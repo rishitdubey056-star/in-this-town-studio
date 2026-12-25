@@ -1,0 +1,27 @@
+{
+  "name": "in-this-town-studio",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "render:test": "remotion render src/index.ts ShadowTest out/shadow-test.mp4",
+    "render:story": "remotion render src/index.ts ShadowStory out/shadow-story.mp4"
+  },
+  "dependencies": {
+    "@react-three/fiber": "^8.17.10",
+    "@remotion/cli": "4.0.0",
+    "@remotion/renderer": "4.0.0",
+    "@remotion/three": "^4.0.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.0",
+    "three": "0.170.0"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@types/three": "0.170.0",
+    "typescript": "5.7.2"
+  }
+}
